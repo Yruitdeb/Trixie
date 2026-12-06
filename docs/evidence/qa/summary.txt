@@ -1,5 +1,5 @@
-Last runner invocation: 2026-12-06T20:32:04+05:00
-Source SHA-256: 3363aba238124ef9d7c647f23ac488436671d5b483d65bac1da916111962cd26
+Last runner invocation: 2026-12-06T20:47:43+05:00
+Source SHA-256: cc0ea25b84a9bb49b2ece69495606ba419f4f92dca34de58fc8715bb152300ea
 Total: 32 | PASS: 27 | FAIL: 0 | Pending: 5
 T-01 PASS: 5 pages loaded; main visible; no uncaught page errors.
 T-02 PASS: 8/8 unique markers: activities, contact, education, intro, plans, privacy, projects, subjects
@@ -25,11 +25,11 @@ T-21 PASS: Authorized email present; privacy keys present in all locales; GitHub
 T-22 PASS: 10 page/theme combinations: computed background and aria state verified.
 T-23 PASS: Persistence and reset checked.
 T-24 PASS: Disabled JS, blocked storage and invalid stored preferences checked.
-T-25 PASS: Uncompressed response-body budget (conservative for compressed transfer): index.html: 42089 B; education.html: 41806 B; projects.html: 42534 B; about.html: 40512 B; contact.html: 40266 B
+T-25 PASS: Uncompressed response-body budget (conservative for compressed transfer): index.html: 42898 B; education.html: 42615 B; projects.html: 43343 B; about.html: 41321 B; contact.html: 41075 B
 T-26 PASS: 5 shared shells; 106 keys per locale; 199 bindings match EN; Node syntax not checked (Node unavailable). No build dependencies.
 T-27 PENDING: 
 T-28 PENDING: 
 T-29 PENDING: 
 T-30 PASS: dark text/bg=14.28:1; dark text/surface=12.40:1; dark muted/bg=9.13:1; dark muted/surface=7.93:1; dark accent/bg=11.21:1; dark accent/surface=9.73:1; dark accent/active=8.08:1; dark border/bg=3.98:1; dark border/surface=3.46:1; light text/bg=12.77:1; light text/surface=11.45:1; light muted/bg=6.20:1; light muted/surface=5.55:1; light accent/bg=6.03:1; light accent/surface=5.40:1; light accent/active=5.37:1; light border/bg=3.89:1; light border/surface=3.49:1; token-only check, rendered contrast still needs review.
-T-31 PASS: 61046 bytes total deployable source; conservative disk-size check, not measured browser transfer.
+T-31 PASS: 62483 bytes total deployable source; conservative disk-size check, not measured browser transfer.
 T-32 PENDING: 

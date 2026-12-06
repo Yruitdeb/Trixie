@@ -1,0 +1,414 @@
+diff --git a/src/about.html b/src/about.html
+index ffbf272..bb962ad 100644
+--- a/src/about.html
++++ b/src/about.html
+@@ -15,11 +15,26 @@
+   <a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
+   <header class="site-header">
+     <div class="container header-inner">
+-    <div class="topline"><a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
+-    <div class="controls" hidden>
+-    <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel"><button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button><button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button><button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button></div><button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button></div></div>
+-    <nav aria-label="Main navigation" data-i18n-aria="navLabel"><a href="index.html" data-i18n="home">Home</a><a href="education.html" data-i18n="education">Education</a><a href="projects.html" data-i18n="projects">Projects</a><a href="about.html" data-i18n="about" aria-current="page">About</a><a href="contact.html" data-i18n="contact">Contact</a></nav>
+-  </div></header>
++      <div class="topline">
++        <a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
++        <div class="controls" hidden>
++          <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel">
++            <button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button>
++            <button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button>
++            <button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button>
++          </div>
++          <button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button>
++        </div>
++      </div>
++      <nav aria-label="Main navigation" data-i18n-aria="navLabel">
++        <a href="index.html" data-i18n="home">Home</a>
++        <a href="education.html" data-i18n="education">Education</a>
++        <a href="projects.html" data-i18n="projects">Projects</a>
++        <a href="about.html" data-i18n="about" aria-current="page">About</a>
++        <a href="contact.html" data-i18n="contact">Contact</a>
++      </nav>
++    </div>
++  </header>
+   <main class="container main" id="main" tabindex="-1">
+     <section data-section="activities">
+     <div class="page-heading"><span class="prompt" aria-hidden="true">~/ about</span>
+diff --git a/src/contact.html b/src/contact.html
+index e237bf1..388b871 100644
+--- a/src/contact.html
++++ b/src/contact.html
+@@ -15,11 +15,26 @@
+   <a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
+   <header class="site-header">
+     <div class="container header-inner">
+-    <div class="topline"><a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
+-    <div class="controls" hidden>
+-    <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel"><button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button><button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button><button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button></div><button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button></div></div>
+-    <nav aria-label="Main navigation" data-i18n-aria="navLabel"><a href="index.html" data-i18n="home">Home</a><a href="education.html" data-i18n="education">Education</a><a href="projects.html" data-i18n="projects">Projects</a><a href="about.html" data-i18n="about">About</a><a href="contact.html" data-i18n="contact" aria-current="page">Contact</a></nav>
+-  </div></header>
++      <div class="topline">
++        <a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
++        <div class="controls" hidden>
++          <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel">
++            <button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button>
++            <button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button>
++            <button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button>
++          </div>
++          <button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button>
++        </div>
++      </div>
++      <nav aria-label="Main navigation" data-i18n-aria="navLabel">
++        <a href="index.html" data-i18n="home">Home</a>
++        <a href="education.html" data-i18n="education">Education</a>
++        <a href="projects.html" data-i18n="projects">Projects</a>
++        <a href="about.html" data-i18n="about">About</a>
++        <a href="contact.html" data-i18n="contact" aria-current="page">Contact</a>
++      </nav>
++    </div>
++  </header>
+   <main class="container main" id="main" tabindex="-1">
+     <section data-section="contact">
+     <div class="page-heading"><span class="prompt" aria-hidden="true">~/ contact</span>
+diff --git a/src/education.html b/src/education.html
+index 483398c..f6b6f7e 100644
+--- a/src/education.html
++++ b/src/education.html
+@@ -15,11 +15,26 @@
+   <a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
+   <header class="site-header">
+     <div class="container header-inner">
+-    <div class="topline"><a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
+-    <div class="controls" hidden>
+-    <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel"><button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button><button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button><button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button></div><button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button></div></div>
+-    <nav aria-label="Main navigation" data-i18n-aria="navLabel"><a href="index.html" data-i18n="home">Home</a><a href="education.html" data-i18n="education" aria-current="page">Education</a><a href="projects.html" data-i18n="projects">Projects</a><a href="about.html" data-i18n="about">About</a><a href="contact.html" data-i18n="contact">Contact</a></nav>
+-  </div></header>
++      <div class="topline">
++        <a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
++        <div class="controls" hidden>
++          <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel">
++            <button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button>
++            <button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button>
++            <button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button>
++          </div>
++          <button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button>
++        </div>
++      </div>
++      <nav aria-label="Main navigation" data-i18n-aria="navLabel">
++        <a href="index.html" data-i18n="home">Home</a>
++        <a href="education.html" data-i18n="education" aria-current="page">Education</a>
++        <a href="projects.html" data-i18n="projects">Projects</a>
++        <a href="about.html" data-i18n="about">About</a>
++        <a href="contact.html" data-i18n="contact">Contact</a>
++      </nav>
++    </div>
++  </header>
+   <main class="container main" id="main" tabindex="-1">
+     <section data-section="education">
+     <div class="page-heading"><span class="prompt" aria-hidden="true">~/ education</span>
+diff --git a/src/index.html b/src/index.html
+index 0bb6471..e27deb0 100644
+--- a/src/index.html
++++ b/src/index.html
+@@ -15,11 +15,26 @@
+   <a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
+   <header class="site-header">
+     <div class="container header-inner">
+-    <div class="topline"><a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
+-    <div class="controls" hidden>
+-    <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel"><button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button><button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button><button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button></div><button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button></div></div>
+-    <nav aria-label="Main navigation" data-i18n-aria="navLabel"><a href="index.html" data-i18n="home" aria-current="page">Home</a><a href="education.html" data-i18n="education">Education</a><a href="projects.html" data-i18n="projects">Projects</a><a href="about.html" data-i18n="about">About</a><a href="contact.html" data-i18n="contact">Contact</a></nav>
+-  </div></header>
++      <div class="topline">
++        <a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
++        <div class="controls" hidden>
++          <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel">
++            <button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button>
++            <button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button>
++            <button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button>
++          </div>
++          <button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button>
++        </div>
++      </div>
++      <nav aria-label="Main navigation" data-i18n-aria="navLabel">
++        <a href="index.html" data-i18n="home" aria-current="page">Home</a>
++        <a href="education.html" data-i18n="education">Education</a>
++        <a href="projects.html" data-i18n="projects">Projects</a>
++        <a href="about.html" data-i18n="about">About</a>
++        <a href="contact.html" data-i18n="contact">Contact</a>
++      </nav>
++    </div>
++  </header>
+   <main class="container main" id="main" tabindex="-1">
+     <section data-section="intro" class="hero">
+     <div class="hero-copy"><span class="prompt" aria-hidden="true">$ whoami</span>
+diff --git a/src/projects.html b/src/projects.html
+index be87408..fbbbaf7 100644
+--- a/src/projects.html
++++ b/src/projects.html
+@@ -15,11 +15,26 @@
+   <a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
+   <header class="site-header">
+     <div class="container header-inner">
+-    <div class="topline"><a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
+-    <div class="controls" hidden>
+-    <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel"><button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button><button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button><button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button></div><button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button></div></div>
+-    <nav aria-label="Main navigation" data-i18n-aria="navLabel"><a href="index.html" data-i18n="home">Home</a><a href="education.html" data-i18n="education">Education</a><a href="projects.html" data-i18n="projects" aria-current="page">Projects</a><a href="about.html" data-i18n="about">About</a><a href="contact.html" data-i18n="contact">Contact</a></nav>
+-  </div></header>
++      <div class="topline">
++        <a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
++        <div class="controls" hidden>
++          <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel">
++            <button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button>
++            <button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button>
++            <button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button>
++          </div>
++          <button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button>
++        </div>
++      </div>
++      <nav aria-label="Main navigation" data-i18n-aria="navLabel">
++        <a href="index.html" data-i18n="home">Home</a>
++        <a href="education.html" data-i18n="education">Education</a>
++        <a href="projects.html" data-i18n="projects" aria-current="page">Projects</a>
++        <a href="about.html" data-i18n="about">About</a>
++        <a href="contact.html" data-i18n="contact">Contact</a>
++      </nav>
++    </div>
++  </header>
+   <main class="container main" id="main" tabindex="-1">
+     <section data-section="projects">
+     <div class="page-heading"><span class="prompt" aria-hidden="true">~/ projects</span>
+diff --git a/src/script.js b/src/script.js
+index c5f5467..b76bf1f 100644
+--- a/src/script.js
++++ b/src/script.js
+@@ -1,61 +1,101 @@
+ /* Progressive enhancement: English HTML remains usable without JavaScript. */
+ (() => {
+   'use strict';
++
+   const root = document.documentElement;
++  const controls = document.querySelector('.controls');
+   const languageButtons = document.querySelectorAll('[data-language]');
+   const themeButton = document.getElementById('theme-toggle');
+   const themeLabel = document.getElementById('theme-label');
+-  const languageKey = 'portfolio.language';
+-  const themeKey = 'portfolio.theme';
++
++  // Leave the native English page usable if the enhancement cannot initialize.
++  if (!controls || !themeButton || !themeLabel ||
++      typeof translations === 'undefined' || !translations?.en) return;
++
++  const LANGUAGE_KEY = 'portfolio.language';
++  const THEME_KEY = 'portfolio.theme';
+   const languages = ['en', 'ru', 'kk'];
+   const themes = ['dark', 'light'];
++  const bindings = [
++    ['data-i18n', null],
++    ['data-i18n-aria', 'aria-label'],
++    ['data-i18n-content', 'content'],
++    ['data-i18n-alt', 'alt']
++  ];
+ 
+   function readPreference(key, allowed, fallback) {
+     try {
+       const value = localStorage.getItem(key);
+       return allowed.includes(value) ? value : fallback;
+-    } catch { return fallback; }
++    } catch {
++      return fallback;
++    }
+   }
++
+   function savePreference(key, value) {
+-    try { localStorage.setItem(key, value); } catch { /* Keep current page state. */ }
++    try {
++      localStorage.setItem(key, value);
++    } catch {
++      // Keep the selection in memory when browser storage is unavailable.
++    }
+   }
+-  let language = readPreference(languageKey, languages, 'en');
+-  let theme = readPreference(themeKey, themes, 'dark');
++
++  let language = readPreference(LANGUAGE_KEY, languages, 'en');
++  let theme = readPreference(THEME_KEY, themes, 'dark');
++
+   function text(key) {
+     return translations[language]?.[key] ?? translations.en[key] ?? null;
+   }
+-  function translateNodes(selector, datasetKey, apply) {
+-    document.querySelectorAll(selector).forEach(node => {
+-      const value = text(node.dataset[datasetKey]);
+-      if (value !== null) apply(node, value);
+-    });
++
++  function setPressed(button, pressed) {
++    button.setAttribute('aria-pressed', String(pressed));
+   }
++
++  function translateNodes() {
++    for (const [source, target] of bindings) {
++      document.querySelectorAll(`[${source}]`).forEach(node => {
++        const value = text(node.getAttribute(source));
++        if (value === null) return;
++        // Translate only text and the explicitly allowed attributes.
++        if (target === null) node.textContent = value;
++        else node.setAttribute(target, value);
++      });
++    }
++  }
++
+   function updateTheme() {
+     root.dataset.theme = theme;
+-    themeButton.setAttribute('aria-pressed', String(theme === 'dark'));
+-    themeLabel.dataset.i18n = theme === 'dark' ? 'themeDark' : 'themeLight';
+-    themeLabel.textContent = text(themeLabel.dataset.i18n);
++    setPressed(themeButton, theme === 'dark');
++    const labelKey = theme === 'dark' ? 'themeDark' : 'themeLight';
++    themeLabel.dataset.i18n = labelKey;
++    themeLabel.textContent = text(labelKey);
+   }
++
+   function updateLanguage() {
+     root.lang = language;
+-    translateNodes('[data-i18n]', 'i18n', (node, value) => { node.textContent = value; });
+-    translateNodes('[data-i18n-aria]', 'i18nAria', (node, value) => node.setAttribute('aria-label', value));
+-    translateNodes('[data-i18n-content]', 'i18nContent', (node, value) => node.setAttribute('content', value));
+-    translateNodes('[data-i18n-alt]', 'i18nAlt', (node, value) => node.setAttribute('alt', value));
+-    languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
+-    updateTheme();
++    translateNodes();
++    languageButtons.forEach(button => {
++      setPressed(button, button.dataset.language === language);
++    });
+   }
++
+   languageButtons.forEach(button => button.addEventListener('click', () => {
+-    if (!languages.includes(button.dataset.language)) return;
+-    language = button.dataset.language;
++    const next = button.dataset.language;
++    if (!languages.includes(next) || !translations[next]) return;
++    language = next;
+     updateLanguage();
+-    savePreference(languageKey, language);
++    savePreference(LANGUAGE_KEY, language);
+   }));
++
+   themeButton.addEventListener('click', () => {
+     theme = theme === 'dark' ? 'light' : 'dark';
+     updateTheme();
+-    savePreference(themeKey, theme);
++    savePreference(THEME_KEY, theme);
+   });
++
++  // Set the theme's translation key before translating the initial page.
++  if (!translations[language]) language = 'en';
++  updateTheme();
+   updateLanguage();
+-  document.querySelector('.controls').hidden = false;
++  controls.hidden = false;
+ })();
+diff --git a/src/style.css b/src/style.css
+index 0a5f69f..e9817c2 100644
+--- a/src/style.css
++++ b/src/style.css
+@@ -1,18 +1,31 @@
+ /* Shared design tokens and responsive layout. */
++/* 1. Theme tokens */
+ :root {
+   color-scheme: dark;
+-  --bg: #101418; --surface: #1b2229; --text: #dce3e9;
+-  --muted: #aab8c4; --accent: #67d9ed; --border: #657783;
+-  --active: #18333b; --line: #39454e;
++  --bg: #101418;
++  --surface: #1b2229;
++  --text: #dce3e9;
++  --muted: #aab8c4;
++  --accent: #67d9ed;
++  --border: #657783;
++  --active: #18333b;
++  --line: #39454e;
+   --mono: ui-monospace, 'DejaVu Sans Mono', Consolas, monospace;
+   --sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+ }
+ :root[data-theme="light"] {
+   color-scheme: light;
+-  --bg: #e1e4e7; --surface: #d3d9de; --text: #182129;
+-  --muted: #45535f; --accent: #005b70; --border: #63727c;
+-  --active: #c4dce0; --line: #a3afb7;
++  --bg: #e1e4e7;
++  --surface: #d3d9de;
++  --text: #182129;
++  --muted: #45535f;
++  --accent: #005b70;
++  --border: #63727c;
++  --active: #c4dce0;
++  --line: #a3afb7;
+ }
++
++/* 2. Base elements and accessibility */
+ *, *::before, *::after { box-sizing: border-box; }
+ [hidden] { display: none !important; }
+ body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 var(--sans); min-height: 100vh; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+@@ -25,9 +38,11 @@ img { max-width: 100%; height: auto; }
+ h1, h2, h3, dt { font-family: var(--mono); line-height: 1.25; }
+ h1 { font-size: clamp(2rem, 4.5vw, 3.35rem); letter-spacing: -.045em; margin: .65rem 0 1rem; }
+ h2 { font-size: clamp(1.25rem, 2.6vw, 1.65rem); margin: 0 0 1rem; }
+-h3 { font-size: 1.1rem; margin: .85rem 0 .65rem; }
++h3, .project-title { font-size: 1.1rem; margin: .85rem 0 .65rem; }
+ p { margin: 0 0 1rem; }
+ p:last-child { margin-bottom: 0; }
++
++/* 3. Shared page shell */
+ .container { width: min(100%, 1080px); padding-inline: clamp(16px, 3vw, 32px); margin-inline: auto; }
+ .site-header { border-bottom: 1px solid var(--line); }
+ .header-inner { padding-top: 20px; }
+@@ -46,6 +61,8 @@ nav a:hover { color: var(--accent); }
+ .skip-link { position: absolute; top: 8px; left: 8px; z-index: 10; padding: 12px; background: var(--surface); transform: translateY(-160%); }
+ .skip-link:focus { transform: none; }
+ .main { flex: 1; padding-block: clamp(32px, 6vw, 72px); }
++
++/* 4. Home and shared content components */
+ .hero { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 5vw, 56px); }
+ .prompt { color: var(--accent); font: 500 .82rem/1.6 var(--mono); display: block; }
+ .focus-line { font: 600 1rem/1.6 var(--mono); color: var(--accent); }
+@@ -62,9 +79,8 @@ nav a:hover { color: var(--accent); }
+ .featured, .block { margin-top: clamp(34px, 6vw, 64px); }
+ .section-head { justify-content: space-between; margin-bottom: 18px; }
+ .section-head h2 { margin: 0; }
+-.project-grid, .two-col, .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
++.project-grid, .project-grid.full, .two-col, .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+ .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+-.project-grid.full { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .project-card, .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: clamp(16px, 2.5vw, 24px); min-width: 0; }
+ .project-card { display: flex; flex-direction: column; }
+ .project-card p, .panel p { color: var(--muted); }
+@@ -74,6 +90,8 @@ nav a:hover { color: var(--accent); }
+ .kind { color: var(--muted); }
+ .status { border: 1px solid var(--border); border-radius: 3px; color: var(--accent); padding: .15rem .45rem; display: inline-block; }
+ .text-link { font-size: .9rem; }
++
++/* 5. Page-specific content */
+ .page-heading { margin-bottom: 30px; }
+ .muted { color: var(--muted); }
+ .course-list { margin: 0; padding-left: 1.25rem; color: var(--text); }
+@@ -89,9 +107,13 @@ nav a:hover { color: var(--accent); }
+ .plan-list li::before { content: '0' counter(plan); font: 600 .9rem var(--mono); color: var(--accent); }
+ .contact-panel { max-width: 640px; }
+ .email-link { font: 600 clamp(1rem, 3vw, 1.45rem)/1.5 var(--mono); display: inline-block; }
++
++/* 6. Footer */
+ .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+ .footer-inner { justify-content: space-between; padding-block: 20px; }
+ .footer-inner a { display: inline-block; margin-right: 12px; }
++
++/* 7. Responsive overrides */
+ @media (max-width: 760px) {
+   .hero { grid-template-columns: 1fr; }
+   .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@@ -106,4 +128,3 @@ nav a:hover { color: var(--accent); }
+   .footer-inner { align-items: flex-start; flex-direction: column; }
+ }
+ 
+-.project-title { font-size: 1.1rem; margin: .85rem 0 .65rem; }

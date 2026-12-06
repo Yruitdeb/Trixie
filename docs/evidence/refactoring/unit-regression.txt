@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: language bindings, theme label and ARIA state stay synchronized
+ok 1 - language bindings, theme label and ARIA state stay synchronized
+  ---
+  duration_ms: 6.096905
+  type: 'test'
+  ...
+# Subtest: stored preferences initialize the matching translated theme
+ok 2 - stored preferences initialize the matching translated theme
+  ---
+  duration_ms: 3.758877
+  type: 'test'
+  ...
+# Subtest: blocked storage and invalid preferences remain safe
+ok 3 - blocked storage and invalid preferences remain safe
+  ---
+  duration_ms: 3.077717
+  type: 'test'
+  ...
+# Subtest: absent locale key falls back to English
+ok 4 - absent locale key falls back to English
+  ---
+  duration_ms: 1.682065
+  type: 'test'
+  ...
+# Subtest: missing dictionary leaves English baseline and hidden controls intact
+ok 5 - missing dictionary leaves English baseline and hidden controls intact
+  ---
+  duration_ms: 1.237672
+  type: 'test'
+  ...
+# Subtest: missing theme control prevents partial initialization without throwing
+ok 6 - missing theme control prevents partial initialization without throwing
+  ---
+  duration_ms: 1.158343
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 174.101392

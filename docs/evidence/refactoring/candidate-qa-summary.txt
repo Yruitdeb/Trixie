@@ -1,0 +1,35 @@
+Last runner invocation: 2026-12-06T15:34:27+00:00
+Source SHA-256: 1f8b6a996bd98851c7f776b7d7498c841a79b3b3e5a4c62ca7d72098e0d820de
+Total: 32 | PASS: 13 | FAIL: 0 | Pending: 19
+T-01 PENDING: 
+T-02 PASS: 8/8 unique markers: activities, contact, education, intro, plans, privacy, projects, subjects
+T-03 PENDING: 
+T-04 PENDING: 
+T-05 PENDING: 
+T-06 PENDING: 
+T-07 PENDING: 
+T-08 PENDING: 
+T-09 PENDING: 
+T-10 PENDING: 
+T-11 PASS: 5 pages: landmarks, headings and skip links valid; 0 img elements (portrait not supplied; no img alt to exercise).
+T-12 PASS: 73 href/src references checked locally. External reachability and mail-client delivery not tested.
+T-13 PASS: All five page heads have required default metadata and localization bindings.
+T-14 PASS: Deployable files passed limited pattern/element scan; history, image rights and all possible secrets require independent review.
+T-15 PENDING: 
+T-16 PENDING: 
+T-17 PASS: Intro and both CTA targets agree with inventory; optional portrait absent.
+T-18 PASS: 12 completed and 5 current selected courses correctly grouped; education matches inventory. Owner linguistic/factual review pending.
+T-19 PASS: 5 project status/type labels match inventory; basic C/RE and rover team role preserved.
+T-20 PASS: Activities, hobbies and future plans agree with supplied inventory.
+T-21 PASS: Authorized email present; privacy keys present in all locales; GitHub profile omitted because URL unconfirmed.
+T-22 PENDING: 
+T-23 PENDING: 
+T-24 PENDING: 
+T-25 PENDING: 
+T-26 PASS: 5 shared shells; 106 keys per locale; 199 bindings match EN; Node syntax checked. No build dependencies.
+T-27 PENDING: 
+T-28 PENDING: 
+T-29 PENDING: 
+T-30 PASS: dark text/bg=14.28:1; dark text/surface=12.40:1; dark muted/bg=9.13:1; dark muted/surface=7.93:1; dark accent/bg=11.21:1; dark accent/surface=9.73:1; dark accent/active=8.08:1; dark border/bg=3.98:1; dark border/surface=3.46:1; light text/bg=12.77:1; light text/surface=11.45:1; light muted/bg=6.20:1; light muted/surface=5.55:1; light accent/bg=6.03:1; light accent/surface=5.40:1; light accent/active=5.37:1; light border/bg=3.89:1; light border/surface=3.49:1; token-only check, rendered contrast still needs review.
+T-31 PASS: 62483 bytes total deployable source; conservative disk-size check, not measured browser transfer.
+T-32 PENDING: 

@@ -1,0 +1,9 @@
+about.html: DOM tags, attributes and non-whitespace text identical (whitespace-only nodes ignored).
+contact.html: DOM tags, attributes and non-whitespace text identical (whitespace-only nodes ignored).
+education.html: DOM tags, attributes and non-whitespace text identical (whitespace-only nodes ignored).
+index.html: DOM tags, attributes and non-whitespace text identical (whitespace-only nodes ignored).
+projects.html: DOM tags, attributes and non-whitespace text identical (whitespace-only nodes ignored).
+translations.js: byte-for-byte unchanged.
+assets/favicon.svg: byte-for-byte unchanged.
+base: 61046 bytes; SHA-256 49e4d0c69daccc3b5f8cc7ea34c41137a2551022e9230f8287b65fec83537ccc
+work: 62483 bytes; SHA-256 1f8b6a996bd98851c7f776b7d7498c841a79b3b3e5a4c62ca7d72098e0d820de
