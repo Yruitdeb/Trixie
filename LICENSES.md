@@ -14,3 +14,12 @@ Initial inventory — 2026-12-06, planning stage. This is not a grant of an open
 | Local favicon SVG | Original simple terminal-prompt drawing generated for Session 2 | Student project materials, AI-assisted | No third-party asset reused; project license not selected. |
 
 No stock images, third-party logos, icon sets, certificates, copied site components, external fonts or rover team assets included. Before release update this inventory for every reused photo, icon, code component and dependency, including attribution and permission where needed. Do not add an MIT or other project license without owner choice.
+<!-- FINALIZATION_AMENDMENT -->
+
+## Final asset inventory amendment (2026-12-06)
+
+| Item | Source | Owner / permission / license |
+|---|---|---|
+| `src/assets/profile.jpg` | Student-supplied local portrait, added to public site | Photographer/rights holder and applicable permission/license not confirmed. Student must confirm publishing rights and metadata removal before release. |
+
+Earlier portrait-absence statements are historical; the actual photograph is now present. No project-wide open-source license is inferred.

@@ -96,3 +96,8 @@ Design is a proposal, not teacher-approved. Compare to FR/NFR/AC IDs in requirem
 ## Session 2 implementation note (2026-12-06)
 
 The implementation prompt specifies root-level `style.css`, `script.js`, `translations.js` and `assets/`. These supersede the proposed nested CSS/JS paths; the five-page architecture, translation mechanism and requirements are unchanged. A local original favicon is included. The home page uses a static technical summary panel while the optional portrait is absent. Owner review and teacher approval remain unrecorded; formal testing is pending.
+<!-- FINALIZATION_AMENDMENT -->
+
+## Implemented architecture and release amendment (2026-12-06)
+
+Actual shared assets are `src/style.css`, `src/script.js` and `src/translations.js`; the local favicon is `src/assets/favicon.svg` and home portrait is `src/assets/profile.jpg`. The website is published using GitHub Actions to GitHub Pages; the student reports this alternative is allowed. All five static HTML files and eight sections remain. The original wireframes and UML are planning artifacts; the portrait now appears above the terminal summary in the home panel. Current component diagram paths reflect deployment.

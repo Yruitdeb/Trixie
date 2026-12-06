@@ -66,3 +66,8 @@ Iteration 1 goal: all core pages, truthful content, complete translations, navig
 Checkpoint 01 requirements and 02 design: request actual supervisor feedback before implementation where possible. Checkpoint 03 prototype after first output; 04 quality after testing and review; 05 launch after deployment. Record actual dates, decisions and evidence in `08_checkpoints.md`; if unavailable say so. Update backlog/criteria through explicit change records. No approvals inferred.
 
 Release requires every AC mapped to at least one executed test; at least 12 total tests (17 ACs here, so at least 17 traceability rows); automated and manual testing with at least one other person, real fixes/retests, HTTPS checks, completed licensing and public privacy audit, owner-reviewed translations, all five submission files, committed submission.json and v1.0 tag. First implementation prompt/output saved in docs/evidence; six real AI exchanges; review includes at least 3 accepted, 1 corrected and 1 rejected suggestions with evidence. Reflection 400–600 words. Final report must match working sources.
+<!-- FINALIZATION_AMENDMENT -->
+
+## Hosting and content amendment (2026-12-06)
+
+The student reports that GitHub Pages is permitted. The deployed release uses GitHub Actions publishing only `src/`; the same HTTPS and privacy requirements apply. The home portrait was added after the last committed refactored test run. It is optional under FR-03; verify it and its rights now. No requirement IDs or acceptance criteria have changed. Teacher checkpoint evidence remains unavailable.

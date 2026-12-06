@@ -1,0 +1,20 @@
+Actual final release check: 2026-12-06T22:53:13+05:00
+Source SHA-256: 1b04c0b704bde5e994d77163f85a647d0f56c86e4be02698ad4d23bbe176dc1b
+Current evidence: 28 PASS | 0 FAIL | 4 pending (32 total)
+Stale or absent evidence not counted: none
+Public byte comparison (including root): 11/11 exact matches
+  (public root): MATCH
+  about.html: MATCH
+  assets/favicon.svg: MATCH
+  assets/profile.jpg: MATCH
+  contact.html: MATCH
+  education.html: MATCH
+  index.html: MATCH
+  projects.html: MATCH
+  script.js: MATCH
+  style.css: MATCH
+  translations.js: MATCH
+Current per-test results: T-01 PASS, T-02 PASS, T-03 PASS, T-04 PASS, T-05 PASS, T-06 PASS, T-07 PASS, T-08 PASS, T-09 PASS, T-10 PASS, T-11 PASS, T-12 PASS, T-13 PASS, T-14 PASS, T-15 PASS, T-16 PASS, T-17 PASS, T-18 PASS, T-19 PASS, T-20 PASS, T-21 PASS, T-22 PASS, T-23 PASS, T-24 PASS, T-25 PASS, T-26 PASS, T-27 PENDING, T-28 PENDING, T-29 PENDING, T-30 PASS, T-31 PASS, T-32 PENDING
+Pending tests: T-27, T-28, T-29, T-32
+Failed tests: none
+Byte comparison is not T-16. Only runner evidence establishes T-16. Peer, teacher and permission facts require real human evidence.

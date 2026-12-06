@@ -1,2 +1,4 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository URL: https://github.com/Yruitdeb/tsis01-24B031023
+AI platform: ChatGPT (GPT-6.2)
+AI platform project URL: Not available; six exchange records are in ai/exchange-01.md through exchange-06.md.
+Public website: https://yruitdeb.github.io/tsis01-24B031023/

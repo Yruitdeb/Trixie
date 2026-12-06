@@ -79,3 +79,8 @@ Text: owner is source of biographical facts; AI drafted wording and translations
 ## Contact method
 
 Use `mailto:yruitdeb@gmail.com` and a verified HTTPS public GitHub profile link once provided. No contact form, phone, address or private login. Do not create a placeholder link or guess a URL. A missing GitHub URL is a release limitation to resolve or explicitly disclose. Provide localized link names and privacy notice.
+<!-- FINALIZATION_AMENDMENT -->
+
+## Added portrait (2026-12-06)
+
+The student added `src/assets/profile.jpg` to the home page. The source contains a localized alt binding and CSS grayscale treatment. The actual photographer/rightsholder, permission and removal of private image metadata have not been independently verified; record these before claiming privacy/licensing completion. No raw transcript is included in the submission package.

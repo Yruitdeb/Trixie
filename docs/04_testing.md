@@ -9,9 +9,9 @@ AI session 3, 2026-12-06. Tested the Session 2 first usable source (`src/`), not
 ## Actual results and traceability
 
 <!-- QA_RESULTS_START -->
-Last runner invocation: 2026-12-06T20:47:43+05:00. Source SHA-256: `cc0ea25b84a9bb49b2ece69495606ba419f4f92dca34de58fc8715bb152300ea`.
+Last runner invocation: 2026-12-06T22:51:17+05:00. Source SHA-256: `1b04c0b704bde5e994d77163f85a647d0f56c86e4be02698ad4d23bbe176dc1b`.
 
-**32 total; 27 PASS; 0 FAIL; 5 pending.**
+**32 total; 28 PASS; 0 FAIL; 4 pending.**
 
 | Test | AC | Result | Evidence |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Last runner invocation: 2026-12-06T20:47:43+05:00. Source SHA-256: `cc0ea25b84a9
 | T-13 | AC-01 | PASS | docs/evidence/qa/T-13.txt |
 | T-14 | AC-13 | PASS | docs/evidence/qa/T-14.txt |
 | T-15 | AC-17 | PASS | docs/evidence/qa/T-15.txt |
-| T-16 | AC-14 | Pending | — |
+| T-16 | AC-14 | PASS | docs/evidence/qa/T-16.txt |
 | T-17 | AC-03 | PASS | docs/evidence/qa/T-17.txt |
 | T-18 | AC-04 | PASS | docs/evidence/qa/T-18.txt |
 | T-19 | AC-05 | PASS | docs/evidence/qa/T-19.txt |

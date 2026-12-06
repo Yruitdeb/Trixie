@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031023",
+  "full_name": "Yerdauit Yerlanuly",
+  "group": "Tue, 16 - 19",
+  "site_url": "https://yruitdeb.github.io/tsis01-24B031023/",
+  "repo_url": "https://github.com/Yruitdeb/tsis01-24B031023",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,13 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Latest local verification: 28 PASS, 0 FAIL, 4 pending on source SHA-256 1b04c0b704bde5e994d77163f85a647d0f56c86e4be02698ad4d23bbe176dc1b.",
+    "Final-source verification: pending tests T-27, T-28, T-29, T-32.",
+    "Portrait rights/photographer and metadata removal not independently confirmed; verify before final release.",
+    "GitHub profile link is not present in the portfolio; email is the published contact method.",
+    "Teacher checkpoint outcomes and explicit approval of alternative hosting are not independently documented; student reports GitHub Pages is permitted.",
+    "AI evidence uses six preserved exchange records and generated artifacts; public planning prompt redacted and conversational responses not verbatim exports.",
+    "Final tag v1.0 and its 40-character SHA must be created/verified after final commit."
+  ]
 }

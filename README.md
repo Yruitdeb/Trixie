@@ -52,3 +52,8 @@ UTF-8, relative internal links, shared CSS/JS, no generated build committed unle
 ## First implementation (Session 2)
 
 The five HTML pages share `src/style.css`, `src/translations.js`, and `src/script.js`; `src/assets/favicon.svg` is an original local SVG. These root-level names follow the implementation prompt, superseding the proposed nested CSS/JS paths only. The English baseline is readable without JS; language and theme are progressive enhancements. The profile portrait and verified GitHub URL remain absent until supplied. Review translations before release. The preliminary static check results and browser limitation are recorded in `docs/evidence/implementation-checks.md`. Formal tests remain pending. The exact text prompt and frozen source archive are in `docs/evidence/`.
+<!-- FINALIZATION_AMENDMENT -->
+
+## Final documentation and deployment (2026-12-06)
+
+The earlier sections describe historical planning and implementation. Current public portfolio: https://yruitdeb.github.io/tsis01-24B031023/. Repository: https://github.com/Yruitdeb/tsis01-24B031023. GitHub Pages is used with student-reported permission; `.github/workflows/deploy.yml` uploads `./src`. The portrait now exists at `src/assets/profile.jpg`; the public email is the contact method. Run `bash tests/run-qa.sh` for local verification and `bash tests/run-qa.sh --public https://yruitdeb.github.io/tsis01-24B031023/` for hosted checks. Latest actual evidence: `docs/evidence/qa/summary.txt` and `docs/tests.csv`; see `docs/06_deployment.md` and `docs/evidence/finalization/` for release checks. The five final-format files are in `submission/`. No teacher or peer approval is inferred. Tag v1.0 only after reviewing current evidence and committing all final files.

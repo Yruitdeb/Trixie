@@ -1,0 +1,5 @@
+T-16 | PASS
+Time: 2026-12-06T22:51:17+05:00
+Source SHA-256: 1b04c0b704bde5e994d77163f85a647d0f56c86e4be02698ad4d23bbe176dc1b
+Expected: Public HTTPS pages and local assets load; no mixed content, broken essential links or errors.
+Actual: Public HTTPS: 5 pages × 2 widths × 3 locales × 2 themes; links and request errors checked. Mail delivery not exercised.

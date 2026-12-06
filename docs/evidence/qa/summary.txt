@@ -1,6 +1,6 @@
-Last runner invocation: 2026-12-06T20:47:43+05:00
-Source SHA-256: cc0ea25b84a9bb49b2ece69495606ba419f4f92dca34de58fc8715bb152300ea
-Total: 32 | PASS: 27 | FAIL: 0 | Pending: 5
+Last runner invocation: 2026-12-06T22:51:17+05:00
+Source SHA-256: 1b04c0b704bde5e994d77163f85a647d0f56c86e4be02698ad4d23bbe176dc1b
+Total: 32 | PASS: 28 | FAIL: 0 | Pending: 4
 T-01 PASS: 5 pages loaded; main visible; no uncaught page errors.
 T-02 PASS: 8/8 unique markers: activities, contact, education, intro, plans, privacy, projects, subjects
 T-03 PASS: 25 navigation paths with active link checked.
@@ -11,13 +11,13 @@ T-07 PASS: 15 page/language combinations checked.
 T-08 PASS: 60 viewport/page/language/theme combinations checked.
 T-09 PASS: 60 viewport/page/language/theme combinations checked.
 T-10 PASS: All 5 pages × 2 themes: tab reachability, outline, language and skip activation checked.
-T-11 PASS: 5 pages: landmarks, headings and skip links valid; 0 img elements (portrait not supplied; no img alt to exercise).
-T-12 PASS: 73 href/src references checked locally. External reachability and mail-client delivery not tested.
+T-11 PASS: 5 pages: landmarks, headings and skip links valid; 1 img elements; alt attributes checked.
+T-12 PASS: 74 href/src references checked locally. External reachability and mail-client delivery not tested.
 T-13 PASS: All five page heads have required default metadata and localization bindings.
 T-14 PASS: Deployable files passed limited pattern/element scan; history, image rights and all possible secrets require independent review.
 T-15 PASS: chromium 143.0.7499.4: 10 page/viewport combinations per engine; switches, navigation and console checked.; firefox 144.0.2: 10 page/viewport combinations per engine; switches, navigation and console checked.
-T-16 PENDING: 
-T-17 PASS: Intro and both CTA targets agree with inventory; optional portrait absent.
+T-16 PASS: Public HTTPS: 5 pages × 2 widths × 3 locales × 2 themes; links and request errors checked. Mail delivery not exercised.
+T-17 PASS: Intro and both CTA targets agree with inventory; portrait present: True.
 T-18 PASS: 12 completed and 5 current selected courses correctly grouped; education matches inventory. Owner linguistic/factual review pending.
 T-19 PASS: 5 project status/type labels match inventory; basic C/RE and rover team role preserved.
 T-20 PASS: Activities, hobbies and future plans agree with supplied inventory.
@@ -25,11 +25,11 @@ T-21 PASS: Authorized email present; privacy keys present in all locales; GitHub
 T-22 PASS: 10 page/theme combinations: computed background and aria state verified.
 T-23 PASS: Persistence and reset checked.
 T-24 PASS: Disabled JS, blocked storage and invalid stored preferences checked.
-T-25 PASS: Uncompressed response-body budget (conservative for compressed transfer): index.html: 42898 B; education.html: 42615 B; projects.html: 43343 B; about.html: 41321 B; contact.html: 41075 B
-T-26 PASS: 5 shared shells; 106 keys per locale; 199 bindings match EN; Node syntax not checked (Node unavailable). No build dependencies.
+T-25 PASS: Uncompressed response-body budget (conservative for compressed transfer): index.html: 123978 B; education.html: 42855 B; projects.html: 43583 B; about.html: 41561 B; contact.html: 41315 B
+T-26 PASS: 5 shared shells; 106 keys per locale; 200 bindings match EN; Node syntax not checked (Node unavailable). No build dependencies.
 T-27 PENDING: 
 T-28 PENDING: 
 T-29 PENDING: 
 T-30 PASS: dark text/bg=14.28:1; dark text/surface=12.40:1; dark muted/bg=9.13:1; dark muted/surface=7.93:1; dark accent/bg=11.21:1; dark accent/surface=9.73:1; dark accent/active=8.08:1; dark border/bg=3.98:1; dark border/surface=3.46:1; light text/bg=12.77:1; light text/surface=11.45:1; light muted/bg=6.20:1; light muted/surface=5.55:1; light accent/bg=6.03:1; light accent/surface=5.40:1; light accent/active=5.37:1; light border/bg=3.89:1; light border/surface=3.49:1; token-only check, rendered contrast still needs review.
-T-31 PASS: 62483 bytes total deployable source; conservative disk-size check, not measured browser transfer.
+T-31 PASS: 143563 bytes total deployable source; conservative disk-size check, not measured browser transfer.
 T-32 PENDING: 

@@ -132,7 +132,7 @@ def semantic():
    level=int(h.name[1]); check(level<=prev+1,f'{n}: skipped level to {h.name}'); prev=level
   check(s.select_one('a.skip-link[href="#main"]') and s.select_one('main#main'),f'{n}: skip target')
   for img in s.select('img'): imgs+=1; check(img.has_attr('alt') and (img['alt'].strip() or img.get('role')=='presentation'),f'{n}: alt')
- return f'5 pages: landmarks, headings and skip links valid; {imgs} img elements (portrait not supplied; no img alt to exercise).'
+ return f'5 pages: landmarks, headings and skip links valid; {imgs} img elements; alt attributes checked.'
 
 @case(12,'','links','Resolve relative href/src and local fragment targets from each HTML file.','All local files/fragments exist; no insecure URL; mailto is authorized.','static')
 def links():
@@ -206,7 +206,7 @@ def deployed(b,base):
 
 @case(17,'AC-03','content','Inspect home introduction against owner-supplied inventory and project/contact CTA hrefs.','Full name, third-year CSS, embedded/space focus, correct CTA targets.','static')
 def intro():
- s=SOUP['index.html']; check(txt(s,'name')=='Yerdauit Yerlanuly','Name mismatch'); v=txt(s,'intro'); check(all(x in v for x in ['Third-year','Computer Systems and Software','embedded systems','space technology']),'Missing focus'); check(node(s,'viewProjects')['href']=='projects.html' and node(s,'getContact')['href']=='contact.html','CTA mismatch'); return 'Intro and both CTA targets agree with inventory; optional portrait absent.'
+ s=SOUP['index.html']; check(txt(s,'name')=='Yerdauit Yerlanuly','Name mismatch'); v=txt(s,'intro'); check(all(x in v for x in ['Third-year','Computer Systems and Software','embedded systems','space technology']),'Missing focus'); check(node(s,'viewProjects')['href']=='projects.html' and node(s,'getContact')['href']=='contact.html','CTA mismatch'); return 'Intro and both CTA targets agree with inventory; portrait present: '+str(bool(s.select_one('img.profile-photo')))+'.'
 
 @case(18,'AC-04','content','Inspect education content and course grouping, then compare expected data keys across three dictionaries.','KBTU, CSS third year, school 54, 2024; courses 1–12 completed and 13–17 current.','static')
 def education():

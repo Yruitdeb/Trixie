@@ -1,13 +1,13 @@
 flowchart LR
     Owner[Owner] --> Repo[GitHub public repository]
-    Repo -->|manual upload src only| Host[InfinityFree static HTTPS host]
+    Repo -->|GitHub Actions upload src only| Host[GitHub Pages static HTTPS host]
     subgraph Browser[Visitor browser]
       Pages[Five semantic HTML pages]
-      UI[Shared UI logic / app.js]
-      CSS[Shared styles / styles.css]
+      UI[Shared UI logic / script.js]
+      CSS[Shared styles / style.css]
       Locale[Locale dictionary / translations.js]
       Store[(localStorage: language + theme)]
-      Portrait[Optional approved local portrait]
+      Portrait[Local portrait / assets/profile.jpg]
       Pages --> CSS
       Pages --> UI
       Pages -. optional .-> Portrait

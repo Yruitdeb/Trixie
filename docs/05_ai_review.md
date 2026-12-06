@@ -100,3 +100,8 @@ The owner requested the AI to evaluate the recommendations on their behalf. The 
 ## Release conclusion
 
 The archived implementation is a credible static portfolio with substantial reported automated verification. No confirmed frontend failure emerged from the available evidence. It is a **release candidate, not yet a verified release**: final-source QA, public deployment, actual repository security, peer/visual/linguistic review and submission compliance are unresolved. No frontend, test runner, requirements, actual results or previous evidence were changed during this review. The accompanying preflight is new read-only tooling; its outputs are advisory and do not assign PASS/FAIL to TSIS cases. Recommendation implementation and final acceptance remain unverified. The owner has asked the AI to propose the decisions, not to fabricate evidence or human review.
+<!-- FINALIZATION_AMENDMENT -->
+
+## Finalization follow-up (2026-12-06)
+
+The committed refactored QA run at 20:47:43 UTC+5 was retrieved: 27 PASS, 0 FAIL, 5 pending; source hash cc0ea25b84a9bb49b2ece69495606ba419f4f92dca34de58fc8715bb152300ea. The portrait was added afterwards, so R-01 requires fresh evidence. R-03 documentation package was generated; R-04 public page reachability independently observed, hosted interaction and file identity require local checks. R-02, R-05 and R-06 remain subject to genuine verification. The disposition table is AI-proposed, not independent student approval.
