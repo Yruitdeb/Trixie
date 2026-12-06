@@ -1,8 +1,3 @@
-cd ~/me/project/trixie
-
-mkdir -p .github/workflows
-
-cat > .github/workflows/deploy.yml <<'EOF'
 name: Deploy portfolio
 
 on:
@@ -41,4 +36,3 @@ jobs:
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
-EOF
