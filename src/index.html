@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Third-year Computer Systems and Software (CSS) student at Kazakh-British Technical University. I am interested in low-level programming, embedded systems and space technology." data-i18n-content="indexDescription">
+  <meta name="color-scheme" content="dark light">
+  <title data-i18n="indexTitle">Home — Yerdauit Yerlanuly</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="translations.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+    <div class="topline"><a href="index.html" class="brand" aria-label="Yerdauit Yerlanuly"><span aria-hidden="true">~/</span> Yerdauit</a>
+    <div class="controls" hidden>
+    <div class="languages" role="group" aria-label="Language" data-i18n-aria="languageLabel"><button type="button" data-testid="lang-en" data-language="en" data-i18n-aria="langEn" aria-label="English" aria-pressed="true">EN</button><button type="button" data-testid="lang-ru" data-language="ru" data-i18n-aria="langRu" aria-label="Russian" aria-pressed="false">RU</button><button type="button" data-testid="lang-kk" data-language="kk" data-i18n-aria="langKk" aria-label="Kazakh" aria-pressed="false">KK</button></div><button type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="true" data-i18n-aria="themeAction"><span aria-hidden="true">◐</span> <span id="theme-label" data-i18n="themeDark">Dark theme</span></button></div></div>
+    <nav aria-label="Main navigation" data-i18n-aria="navLabel"><a href="index.html" data-i18n="home" aria-current="page">Home</a><a href="education.html" data-i18n="education">Education</a><a href="projects.html" data-i18n="projects">Projects</a><a href="about.html" data-i18n="about">About</a><a href="contact.html" data-i18n="contact">Contact</a></nav>
+  </div></header>
+  <main class="container main" id="main" tabindex="-1">
+    <section data-section="intro" class="hero">
+    <div class="hero-copy"><span class="prompt" aria-hidden="true">$ whoami</span>
+    <h1 data-i18n="name">Yerdauit Yerlanuly</h1>
+    <p class="focus-line" data-i18n="focus">Embedded systems / Robotics / Space</p>
+    <p class="lead" data-i18n="intro">Third-year Computer Systems and Software (CSS) student at Kazakh-British Technical University. I am interested in low-level programming, embedded systems and space technology.</p>
+    <div class="actions"><a href="projects.html" class="button primary" data-i18n="viewProjects">View projects</a><a href="contact.html" class="button" data-i18n="getContact">Get in touch</a></div></div><aside class="terminal-panel" aria-label="Embedded systems / Robotics / Space" data-i18n-aria="focus">
+    <div class="panel-top"><span aria-hidden="true">● ● ●</span><span>~/portfolio</span></div>
+    <div class="terminal-body"><span class="prompt" aria-hidden="true">$ uname</span>
+    <p data-i18n="systemsDesc">Debian 13 (primary), Windows</p><span class="prompt" aria-hidden="true">$ ls skills/</span>
+    <p>C++ · NASM · Python</p><span class="prompt" aria-hidden="true">$ ls projects/</span>
+    <p data-i18n="rover">Mars Rover</p> <span class="status" data-i18n="ongoing">In progress</span></div></aside></section>
+    <section class="featured">
+    <div class="section-head">
+    <h2 data-i18n="featured">Selected work</h2><a href="projects.html" class="text-link" data-i18n="allProjects">All projects</a></div>
+    <div class="project-grid">
+    <article class="project-card">
+    <div class="card-top"><span class="kind" data-i18n="personal">Personal project</span><span class="status" data-i18n="completed">Completed</span></div>
+    <h3 data-i18n="tetris">Tetris in NASM</h3>
+    <p data-i18n="tetrisDesc">A completed personal Tetris project written in NASM.</p><a href="projects.html" class="text-link" data-i18n="viewProjects">View projects</a></article>
+    <article class="project-card">
+    <div class="card-top"><span class="kind" data-i18n="team">Team project</span><span class="status" data-i18n="ongoing">In progress</span></div>
+    <h3 data-i18n="rover">Mars Rover</h3>
+    <p data-i18n="roverDesc">Ongoing KunTech team project. I am a member of the software team.</p><a href="projects.html" class="text-link" data-i18n="viewProjects">View projects</a></article>
+    <article class="project-card">
+    <div class="card-top"><span class="kind" data-i18n="personal">Personal project</span><span class="status" data-i18n="planned">Planned</span></div>
+    <h3 data-i18n="os">Operating system in C and NASM</h3>
+    <p data-i18n="osDesc">A planned personal project combining C and NASM to explore operating system development.</p><a href="projects.html" class="text-link" data-i18n="viewProjects">View projects</a></article></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner"><span>© 2026 Yerdauit Yerlanuly · <span data-i18n="footer">Personal engineering portfolio</span></span>
+    <div><a href="contact.html" class="text-link" data-i18n="contact">Contact</a> <a href="contact.html#privacy" class="text-link" data-i18n="privacy">Privacy</a></div></div></footer>
+</body>
+</html>

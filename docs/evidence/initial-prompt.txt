@@ -1,0 +1,65 @@
+Act as a frontend software engineer.
+
+
+
+Implement the personal portfolio website defined in the provided requirements, design documents, content inventory and AGENTS.md.
+
+
+
+Use semantic HTML5, CSS3 and vanilla JavaScript. Keep the website compatible with static hosting on InfinityFree.
+
+
+
+Implement all eight required sections:
+
+- Introduction
+- Education
+- Subjects
+- Activities
+- Projects
+- Future plans
+- Contact
+- Privacy
+
+Provide complete Kazakh, Russian and English translations, including navigation, buttons and relevant metadata.
+
+
+
+Follow all automated checking requirements from the submission guide:
+
+- data-testid="lang-kk"
+- data-testid="lang-ru"
+- data-testid="lang-en"
+- data-testid="menu" if a mobile menu is used
+- Required data-section attributes
+- Correct HTML lang attribute after switching languages
+- UTF-8 and viewport metadata
+- Alternative text for every image
+- No horizontal scrolling at 375px
+- No insecure assets or broken links
+
+Create a polished, responsive design following the approved visual preferences.
+
+
+
+Do not add fabricated achievements, placeholder content, unnecessary dependencies or authentication.
+
+
+
+Place all deployable website files inside src/. Keep translated content separate from presentation where practical.
+
+
+
+Provide the first usable im
+
+src/\
+├── index.html\
+├── style.css\
+├── script.js\
+├── translations.js\
+└── assets/
+
+
+
+cd src\
+python3 -m http.server 8000
