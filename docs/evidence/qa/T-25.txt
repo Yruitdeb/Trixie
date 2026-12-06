@@ -1,5 +1,5 @@
 T-25 | PASS
-Time: 2026-12-06T20:17:26+05:00
+Time: 2026-12-06T20:31:54+05:00
 Source SHA-256: 3363aba238124ef9d7c647f23ac488436671d5b483d65bac1da916111962cd26
 Expected: Each page <=512000 bytes; no remote dependencies or autoplay.
 Actual: Uncompressed response-body budget (conservative for compressed transfer): index.html: 42089 B; education.html: 41806 B; projects.html: 42534 B; about.html: 40512 B; contact.html: 40266 B

@@ -1,0 +1,4 @@
+Original Session 3 runner; real isolated virtual environment created with --without-pip.
+Exit status: 1
+<temporary-cache>/tsis01-qa-venv/bin/python: No module named pip
+Observed error matches user-reported failure.

@@ -1,0 +1,17 @@
+flowchart TD
+    V[Visitor] --> H[Home / index.html / intro]
+    H --> N[Shared navigation on every page]
+    N --> H
+    N --> E[Education / education.html]
+    N --> P[Projects / projects.html]
+    N --> A[About / about.html]
+    N --> C[Contact / contact.html]
+    E --> E1[education + subjects]
+    P --> P1[projects + skills]
+    A --> A1[activities + plans]
+    C --> C1[contact + privacy]
+    H --> P
+    H --> C
+    N -. controls .-> L[EN / RU / KK + theme]
+    C1 --> M[Email client]
+    C1 -. only verified .-> G[Public GitHub profile]

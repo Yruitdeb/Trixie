@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+ <title id="title">Portfolio desktop wireframe</title>
+ <desc id="desc">Proposed homepage with shared navigation, language and theme controls, introduction, optional portrait, project previews and footer.</desc>
+ <style>text{font-family:monospace;fill:#dce3e9;font-size:14px} .muted{fill:#aab8c4;font-size:13px} .accent{fill:#67d9ed} .big{font-size:30px;font-weight:bold} .small{font-size:12px} .panel{fill:#1b2229;stroke:#657783;stroke-width:1} .line{stroke:#657783;stroke-width:1;fill:none}</style>
+ <rect width="100%" height="100%" fill="#101418"/>
+
+ <text x="32" y="32" class="muted">WIREFRAME / DESKTOP 1280 × 800 / HOME / DARK / EN</text>
+ <rect x="80" y="54" width="1120" height="94" rx="4" class="panel"/>
+ <text x="104" y="85" class="accent">~/ portfolio</text>
+ <text x="104" y="122" class="muted">Home   Education   Projects   About   Contact</text>
+ <rect x="868" y="72" width="154" height="42" rx="3" class="line"/><text x="885" y="98">EN   RU   KK</text>
+ <rect x="1035" y="72" width="140" height="42" rx="3" class="line"/><text x="1055" y="98">Theme: dark</text>
+ <rect x="80" y="172" width="1120" height="292" rx="4" class="panel"/>
+ <text x="108" y="210" class="accent">01 / INTRO</text>
+ <text x="108" y="259" class="big">Yerdauit Yerlanuly</text>
+ <text x="108" y="293">CSS student / Embedded systems / Space technology</text>
+ <text x="108" y="326" class="muted">Brief professional introduction and career direction.</text>
+ <text x="108" y="352" class="muted">Low-level programming, robotics and satellite ambitions.</text>
+ <rect x="108" y="386" width="162" height="44" rx="3" class="line"/><text x="125" y="413" class="accent">View projects →</text>
+ <rect x="284" y="386" width="142" height="44" rx="3" class="line"/><text x="303" y="413">Contact →</text>
+ <rect x="930" y="204" width="230" height="230" rx="3" class="line" stroke-dasharray="6 4"/>
+ <path d="M930 204L1160 434M1160 204L930 434" class="line"/>
+ <rect x="944" y="294" width="202" height="48" fill="#101418"/><text x="962" y="314">Optional B/W portrait</text><text x="979" y="331" class="small muted">Owner supplies image</text>
+ <text x="80" y="504" class="accent">02 / SELECTED WORK</text>
+ <rect x="80" y="520" width="350" height="155" rx="4" class="panel"/><text x="100" y="553">Tetris / NASM</text><text x="100" y="579" class="accent">Completed</text><text x="100" y="608" class="muted">Personal low-level project</text>
+ <rect x="450" y="520" width="370" height="155" rx="4" class="panel"/><text x="470" y="553">Mars Rover / KunTech</text><text x="470" y="579" class="accent">In progress — team</text><text x="470" y="608" class="muted">Software team membership</text>
+ <rect x="840" y="520" width="360" height="155" rx="4" class="panel"/><text x="860" y="553">Operating system / C + NASM</text><text x="860" y="579" class="accent">Planned</text><text x="860" y="608" class="muted">Future learning project</text>
+ <path d="M80 710H1200" class="line"/><text x="80" y="744" class="muted">Yerdauit Yerlanuly</text><text x="974" y="744" class="accent">Contact / Privacy</text>
+
+ </svg>

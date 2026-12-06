@@ -1,0 +1,8 @@
+test_fresh_cache_bootstrap (__main__.BootstrapTests.test_fresh_cache_bootstrap) ... ok
+test_missing_pip_is_repaired_in_place (__main__.BootstrapTests.test_missing_pip_is_repaired_in_place) ... ok
+test_unrecoverable_environment_reports_actionable_error (__main__.BootstrapTests.test_unrecoverable_environment_reports_actionable_error) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 7.160s
+
+OK

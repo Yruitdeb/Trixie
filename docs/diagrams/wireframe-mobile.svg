@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="1120" viewBox="0 0 375 1120" role="img" aria-labelledby="title desc">
+ <title id="title">Portfolio mobile wireframe</title>
+ <desc id="desc">Proposed homepage with shared navigation, language and theme controls, introduction, optional portrait, project previews and footer.</desc>
+ <style>text{font-family:monospace;fill:#dce3e9;font-size:14px} .muted{fill:#aab8c4;font-size:13px} .accent{fill:#67d9ed} .big{font-size:30px;font-weight:bold} .small{font-size:12px} .panel{fill:#1b2229;stroke:#657783;stroke-width:1} .line{stroke:#657783;stroke-width:1;fill:none}</style>
+ <rect width="100%" height="100%" fill="#101418"/>
+
+ <text x="16" y="22" class="small muted">MOBILE / 375 px / SCROLLING HOME</text>
+ <rect x="12" y="36" width="351" height="184" rx="4" class="panel"/>
+ <text x="26" y="65" class="accent">~/ portfolio</text>
+ <rect x="26" y="80" width="48" height="44" class="line"/><text x="41" y="107">EN</text>
+ <rect x="80" y="80" width="48" height="44" class="line"/><text x="95" y="107">RU</text>
+ <rect x="134" y="80" width="48" height="44" class="line"/><text x="149" y="107">KK</text>
+ <rect x="194" y="80" width="153" height="44" class="line"/><text x="215" y="107">Theme: dark</text>
+ <text x="26" y="153">Home    Education    Projects</text><text x="26" y="191">About   Contact</text>
+ <rect x="12" y="232" width="351" height="416" rx="4" class="panel"/>
+ <text x="26" y="259" class="accent">01 / INTRO</text>
+ <rect x="118" y="276" width="139" height="139" class="line" stroke-dasharray="5 3"/><path d="M118 276L257 415M257 276L118 415" class="line"/>
+ <rect x="126" y="327" width="123" height="36" fill="#101418"/><text x="137" y="342" class="small">Optional B/W</text><text x="156" y="357" class="small">portrait</text>
+ <text x="26" y="451" style="font-size:23px;font-weight:bold">Yerdauit Yerlanuly</text>
+ <text x="26" y="480">CSS student / Embedded systems</text><text x="26" y="502">/ Space technology</text>
+ <text x="26" y="529" class="muted">Short professional introduction.</text><text x="26" y="549" class="muted">Robotics and satellite ambitions.</text>
+ <rect x="26" y="575" width="158" height="44" class="line"/><text x="37" y="602" class="accent">View projects →</text>
+ <rect x="196" y="575" width="151" height="44" class="line"/><text x="221" y="602">Contact →</text>
+ <text x="16" y="678" class="accent">02 / SELECTED WORK</text>
+ <rect x="12" y="695" width="351" height="100" rx="4" class="panel"/><text x="26" y="723">Tetris / NASM</text><text x="26" y="750" class="accent">Completed</text><text x="26" y="775" class="muted">Personal project</text>
+ <rect x="12" y="807" width="351" height="100" rx="4" class="panel"/><text x="26" y="835">Mars Rover / KunTech</text><text x="26" y="862" class="accent">In progress — team</text><text x="26" y="887" class="muted">Software team membership</text>
+ <rect x="12" y="919" width="351" height="100" rx="4" class="panel"/><text x="26" y="947">Operating system / C + NASM</text><text x="26" y="974" class="accent">Planned</text><text x="26" y="999" class="muted">Future learning project</text>
+ <path d="M12 1040H363" class="line"/><text x="16" y="1065" class="muted">Yerdauit Yerlanuly</text><text x="16" y="1090" class="accent">Contact / Privacy</text>
+
+ </svg>

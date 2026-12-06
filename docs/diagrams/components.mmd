@@ -1,0 +1,20 @@
+flowchart LR
+    Owner[Owner] --> Repo[GitHub public repository]
+    Repo -->|manual upload src only| Host[InfinityFree static HTTPS host]
+    subgraph Browser[Visitor browser]
+      Pages[Five semantic HTML pages]
+      UI[Shared UI logic / app.js]
+      CSS[Shared styles / styles.css]
+      Locale[Locale dictionary / translations.js]
+      Store[(localStorage: language + theme)]
+      Portrait[Optional approved local portrait]
+      Pages --> CSS
+      Pages --> UI
+      Pages -. optional .-> Portrait
+      UI --> Locale
+      UI <-->|validated preference enums| Store
+      UI -->|text and attributes| Pages
+    end
+    Host -->|HTML CSS JS local assets| Pages
+    Pages -->|mailto| Email[Mail client]
+    Pages -. verified HTTPS link .-> GitHub[Public GitHub profile]

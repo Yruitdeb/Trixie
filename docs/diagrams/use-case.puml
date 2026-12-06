@@ -1,0 +1,34 @@
+@startuml
+left to right direction
+actor "Visitor / Recruiter" as V
+actor "Portfolio owner" as O
+rectangle "Static personal portfolio" {
+  usecase "Read introduction" as Intro
+  usecase "Browse pages" as Browse
+  usecase "View education and subjects" as Edu
+  usecase "View projects and skills" as Proj
+  usecase "Read activities and plans" as About
+  usecase "Switch language" as Lang
+  usecase "Switch theme" as Theme
+  usecase "Remember preferences" as Pref
+  usecase "Read privacy statement" as Privacy
+  usecase "Find contact methods" as Contact
+  usecase "Update content and deploy" as Update
+}
+V --> Intro
+V --> Browse
+V --> Edu
+V --> Proj
+V --> About
+V --> Lang
+V --> Theme
+V --> Privacy
+V --> Contact
+Pref ..> Lang : <<extend>> (storage available)
+Pref ..> Theme : <<extend>> (storage available)
+O --> Update
+note right of Update
+  Owner edits repository offline.
+  No website login or admin panel.
+end note
+@enduml
