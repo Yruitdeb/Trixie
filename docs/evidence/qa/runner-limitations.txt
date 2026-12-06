@@ -1,0 +1,3 @@
+2026-12-06T14:50:50+00:00
+chromium preflight blocked: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:33583/index.html
+firefox preflight blocked: BrowserType.launch: Executable doesn't exist at /home/oai/.cache/ms-playwright/firefox-1497/firefox/firefox

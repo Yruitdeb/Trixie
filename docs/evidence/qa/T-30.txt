@@ -1,0 +1,5 @@
+T-30 | PASS
+Time: 2026-12-06T20:17:07+05:00
+Source SHA-256: 3363aba238124ef9d7c647f23ac488436671d5b483d65bac1da916111962cd26
+Expected: Text >=4.5:1; control border/focus >=3:1 against adjacent backgrounds.
+Actual: dark text/bg=14.28:1; dark text/surface=12.40:1; dark muted/bg=9.13:1; dark muted/surface=7.93:1; dark accent/bg=11.21:1; dark accent/surface=9.73:1; dark accent/active=8.08:1; dark border/bg=3.98:1; dark border/surface=3.46:1; light text/bg=12.77:1; light text/surface=11.45:1; light muted/bg=6.20:1; light muted/surface=5.55:1; light accent/bg=6.03:1; light accent/surface=5.40:1; light accent/active=5.37:1; light border/bg=3.89:1; light border/surface=3.49:1; token-only check, rendered contrast still needs review.
