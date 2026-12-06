@@ -8,6 +8,21 @@
   <title data-i18n="indexTitle">Home — Yerdauit Yerlanuly</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Portrait styling, scoped to the home page. */
+    .profile-photo {
+      display: block;
+      width: 180px;
+      max-width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      filter: grayscale(100%);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      margin: 0 auto 24px;
+    }
+  </style>
   <script src="translations.js" defer></script>
   <script src="script.js" defer></script>
 </head>
@@ -43,7 +58,9 @@
     <p class="lead" data-i18n="intro">Third-year Computer Systems and Software (CSS) student at Kazakh-British Technical University. I am interested in low-level programming, embedded systems and space technology.</p>
     <div class="actions"><a href="projects.html" class="button primary" data-i18n="viewProjects">View projects</a><a href="contact.html" class="button" data-i18n="getContact">Get in touch</a></div></div><aside class="terminal-panel" aria-label="Embedded systems / Robotics / Space" data-i18n-aria="focus">
     <div class="panel-top"><span aria-hidden="true">● ● ●</span><span>~/portfolio</span></div>
-    <div class="terminal-body"><span class="prompt" aria-hidden="true">$ uname</span>
+    <div class="terminal-body">
+      <img src="assets/profile.jpg" class="profile-photo" alt="Yerdauit Yerlanuly" data-i18n-alt="name" width="500" height="500" decoding="async">
+      <span class="prompt" aria-hidden="true">$ uname</span>
     <p data-i18n="systemsDesc">Debian 13 (primary), Windows</p><span class="prompt" aria-hidden="true">$ ls skills/</span>
     <p>C++ · NASM · Python</p><span class="prompt" aria-hidden="true">$ ls projects/</span>
     <p data-i18n="rover">Mars Rover</p> <span class="status" data-i18n="ongoing">In progress</span></div></aside></section>
