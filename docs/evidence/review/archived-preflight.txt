@@ -1,0 +1,11 @@
+TSIS read-only review preflight (not a TSIS test result)
+Source SHA-256: cc0ea25b84a9bb49b2ece69495606ba419f4f92dca34de58fc8715bb152300ea | files: 10 | bytes: 62483
+Requirements: {'FR': 10, 'NFR': 8, 'US': 17, 'AC': 17} | tests: 32 | unmapped: [] | unknown AC: []
+Recorded result counts: {'pending': 19, 'PASS': 13}
+Result evidence missing: [] | fingerprint mismatch: ['T-02', 'T-11', 'T-12', 'T-13', 'T-14', 'T-17', 'T-18', 'T-19', 'T-20', 'T-21', 'T-26', 'T-30', 'T-31']
+Summary matches current source: False
+Required paths absent or empty: ['submission/01_Report.pdf', 'submission/03_AI_Evidence.pdf', 'submission/05_presentation.pptx']
+Presence does not establish completeness, approvals or transcript accuracy.
+Metadata missing keys: [] | empty required fields: ['student_id', 'full_name', 'group', 'site_url', 'repo_url', 'vibe_platform']
+Metadata group/tag/languages/auth shape: False
+Git history unavailable; T-27 remains unverified.

@@ -1,0 +1,8 @@
+Independent review, 2026-12-06.
+Algorithm: SHA-256 over the sorted relative paths and per-file SHA-256 values, exactly as tests/qa_runner.py computes SOURCE_HASH.
+Archived Session 2 source, 9 files: 49e4d0c69daccc3b5f8cc7ea34c41137a2551022e9230f8287b65fec83537ccc
+Same source plus empty src/.gitkeep from instructor ZIP, 10 files: 3363aba238124ef9d7c647f23ac488436671d5b483d65bac1da916111962cd26
+Operator's reported 20:17 run: 3363aba238124ef9d7c647f23ac488436671d5b483d65bac1da916111962cd26
+Exact match. Prior assumption of local frontend edits is not supported by hash discrepancy alone.
+Reconstructed template + Session 1–5 archives, with candidate patch applied and .gitkeep retained: cc0ea25b84a9bb49b2ece69495606ba419f4f92dca34de58fc8715bb152300ea
+Preflight output archived-preflight.txt comes from that reconstruction, not live repository. It correctly detected old source evidence after patch application; does not execute browser tests. Git history unavailable there. No changes to the actual user repository or test results.

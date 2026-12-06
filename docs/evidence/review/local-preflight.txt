@@ -1,0 +1,15 @@
+TSIS read-only review preflight (not a TSIS test result)
+Source SHA-256: cc0ea25b84a9bb49b2ece69495606ba419f4f92dca34de58fc8715bb152300ea | files: 10 | bytes: 62483
+Requirements: {'FR': 10, 'NFR': 8, 'US': 17, 'AC': 17} | tests: 32 | unmapped: [] | unknown AC: []
+Recorded result counts: {'PASS': 27, 'pending': 5}
+Result evidence missing: [] | fingerprint mismatch: []
+Summary matches current source: True
+Required paths absent or empty: ['submission/01_Report.pdf', 'submission/03_AI_Evidence.pdf', 'submission/05_presentation.pptx']
+Presence does not establish completeness, approvals or transcript accuracy.
+Metadata missing keys: [] | empty required fields: ['student_id', 'full_name', 'group', 'site_url', 'repo_url', 'vibe_platform']
+Metadata group/tag/languages/auth shape: False
+HEAD: 7c3608ea82b31fa12c2afd5d65111dd0508b8023
+v1.0 commit: not present
+Working tree entries: 6
+History commits scanned: 8 | potential secret file/commit matches: 0 | suspicious path/commit matches: 0 | scan errors: 0
+Limited scan: excludes archive internals, arbitrary secrets, rights, ignored/untracked files, inaccessible remote history and contextual private details. Review manually. No T-27 PASS assigned.
